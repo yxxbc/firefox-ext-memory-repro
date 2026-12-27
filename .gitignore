@@ -1,0 +1,4 @@
+.work/
+results.csv
+*.log
+.DS_Store

@@ -1,0 +1,10 @@
+jid1-q4sG8pYhq8KGHs@jetpack.xpi
+{7b1bf0b6-a1b9-42b0-b75d-252036438bdc}.xpi
+adguardadblocker@adguard.com.xpi
+{aecec67f-0d10-4fa7-b7c7-609a2db280cf}.xpi
+{5efceaa7-f3a2-4e59-a54b-85319448e305}.xpi
+margin@jiuyang5354.github.io.xpi
+jid0-oFxt2GoakYukFl7Yp42Kq@jetpack.xpi
+firefox@tampermonkey.net.xpi
+@ublacklist.xpi
+uBlock0@raymondhill.net.xpi

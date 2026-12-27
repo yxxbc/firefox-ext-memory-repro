@@ -1,0 +1,6 @@
+time_s,total_children_footprint_mb,big_children_mb
+20,899,"1 tab:343; 3 tab:61; 4 tab:277"
+40,1245,"1 tab:374; 2 rdd:72; 4 tab:209; 6 tab:195; 7 tab:200"
+60,1671,"1 tab:546; 4 tab:177; 6 tab:184; 7 tab:178; 8 tab:344"
+90,1527,"1 tab:449; 4 tab:180; 6 tab:165; 7 tab:147; 8 tab:343"
+120,1448,"1 tab:408; 4 tab:178; 6 tab:154; 7 tab:146; 8 tab:319"
